@@ -1,37 +1,21 @@
 [
   {
-    "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-junior",
-    "title": "Consultant Fonduri Europene Junior",
-    "company": "NEOTRUST LAND S.R.L.",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162666109-working-student-technical-project-administration",
+    "title": "Working Student – Technical Project Administration",
+    "company": "ROBERT BOSCH SRL",
     "location": [
-      "România"
+      "Cluj-Napoca",
+      "Romania"
     ],
     "salary": null,
-    "date": "2026-11-29T21:16:40.547Z",
+    "date": "2026-12-02T01:50:37.348Z",
     "status": "scraped",
     "tags": [
-      "fonduri europene",
-      "implementare proiecte"
+      "managementul proiectelor",
+      "planificarea etapelor"
     ],
-    "matchPercentage": 90,
-    "reason": "Poziție junior în fonduri europene, direct aliniată cu implementarea proiectelor și dosare de finanțare."
-  },
-  {
-    "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-2",
-    "title": "Consultant Fonduri Europene",
-    "company": "NEOTRUST LAND S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.547Z",
-    "status": "scraped",
-    "tags": [
-      "fonduri europene",
-      "implementare proiecte"
-    ],
-    "matchPercentage": 78,
-    "reason": "Rol de consultant fonduri europene aliniat cu implementarea proiectelor finanțate extern, nivel neprecizat clar."
+    "matchPercentage": 72,
+    "reason": "Administrare de proiecte cu planuri, buget, termene și dependențe, aliniat competențelor de management al proiectelor la nivel de working student."
   },
   {
     "url": "https://scandia.ro/joburi/expert-achizitii-publice",
@@ -45,28 +29,10 @@
     "status": "scraped",
     "tags": [
       "achiziții publice",
-      "proceduri achiziție"
+      "managementul proiectelor"
     ],
-    "matchPercentage": 75,
-    "reason": "Rol în achiziții publice, domeniu potrivit, dar titlul de expert sugerează experiență peste nivelul junior."
-  },
-  {
-    "url": "https://bearingpoint.ro/en-ro/careers/open-roles/offer?id=T8465541",
-    "title": "Product Owner / Project Management Internship Bucharest",
-    "company": "BEARINGPOINT SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.494Z",
-    "status": "scraped",
-    "tags": [
-      "planificarea etapelor",
-      "monitorizarea termenelor"
-    ],
-    "matchPercentage": 65,
-    "reason": "Este un internship în managementul proiectelor, dar orientat spre produse digitale și SAP, deci potrivire parțială."
+    "matchPercentage": 70,
+    "reason": "Expert achiziții publice, direct relevant pentru competențele de achiziții și management de proiecte, deși nivelul de experiență cerut e ambiguu."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/KHPFmUUU0M",
@@ -77,31 +43,13 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-30T23:35:49Z",
+    "date": "2026-12-02T01:38:19Z",
     "status": "scraped",
     "tags": [
       "proceduri achiziție",
-      "achiziții"
+      "buget proiect"
     ],
-    "matchPercentage": 65,
-    "reason": "Rol de achiziții relevant pentru proceduri de achiziție, dar în sector privat tehnic, nu public sau sănătate."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3459926",
-    "title": "SPECIALIST IN ACHIZITII",
-    "company": "DIVINGARDEN SRL",
-    "location": [
-      "Beiuș",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-30T07:37:12.909Z",
-    "status": "scraped",
-    "tags": [
-      "proceduri achiziție",
-      "achiziții"
-    ],
-    "matchPercentage": 65,
-    "reason": "Poziție de achiziții cu experiență sub 3 ani, relevantă parțial pentru competențele de achiziție."
+    "matchPercentage": 62,
+    "reason": "Specialist achiziții cu RFQ, evaluare oferte și negociere folosește competențele de achiziții, dar în context privat de infrastructură energetică, nu public/medical."
   }
 ]
