@@ -1,21 +1,37 @@
 [
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162666109-working-student-technical-project-administration",
-    "title": "Working Student – Technical Project Administration",
-    "company": "ROBERT BOSCH SRL",
+    "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-junior",
+    "title": "Consultant Fonduri Europene Junior",
+    "company": "NEOTRUST LAND S.R.L.",
     "location": [
-      "Cluj-Napoca",
-      "Romania"
+      "România"
     ],
     "salary": null,
-    "date": "2026-12-02T01:50:37.348Z",
+    "date": "2026-12-03T17:59:32.063Z",
     "status": "scraped",
     "tags": [
-      "managementul proiectelor",
-      "planificarea etapelor"
+      "fonduri europene",
+      "elaborare proiecte"
     ],
-    "matchPercentage": 72,
-    "reason": "Administrare de proiecte cu planuri, buget, termene și dependențe, aliniat competențelor de management al proiectelor la nivel de working student."
+    "matchPercentage": 90,
+    "reason": "Rol junior direct pe accesarea și elaborarea proiectelor cu fonduri europene, potrivit competențelor tale."
+  },
+  {
+    "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-2",
+    "title": "Consultant Fonduri Europene",
+    "company": "NEOTRUST LAND S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:32.062Z",
+    "status": "scraped",
+    "tags": [
+      "fonduri europene",
+      "implementarea proiectelor"
+    ],
+    "matchPercentage": 78,
+    "reason": "Consultant fonduri europene fără cerință explicită de vechime, cu sarcini de elaborare și depunere proiecte."
   },
   {
     "url": "https://scandia.ro/joburi/expert-achizitii-publice",
@@ -25,31 +41,49 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-11-29T20:57:48.538Z",
+    "date": "2026-12-03T17:59:31.828Z",
     "status": "scraped",
     "tags": [
       "achiziții publice",
       "managementul proiectelor"
     ],
-    "matchPercentage": 70,
-    "reason": "Expert achiziții publice, direct relevant pentru competențele de achiziții și management de proiecte, deși nivelul de experiență cerut e ambiguu."
+    "matchPercentage": 75,
+    "reason": "Expert achiziții publice, domeniu direct relevant pentru competențele de achiziții și management de proiect."
   },
   {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/KHPFmUUU0M",
-    "title": "Specialist Achizitii",
-    "company": "ELECTROGRUP SA",
+    "url": "https://harrison.ro/cariere/job/consultant-in-management-scim",
+    "title": "Consultant in management SCIM",
+    "company": "HARRISON CONSULTING &amp; MANAGEMENT SRL",
     "location": [
-      "Cluj-Napoca",
+      "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-02T01:38:19Z",
+    "date": "2026-12-03T17:59:31.954Z",
     "status": "scraped",
     "tags": [
-      "proceduri achiziție",
-      "buget proiect"
+      "administrație publică",
+      "achiziții publice"
     ],
-    "matchPercentage": 62,
-    "reason": "Specialist achiziții cu RFQ, evaluare oferte și negociere folosește competențele de achiziții, dar în context privat de infrastructură energetică, nu public/medical."
+    "matchPercentage": 70,
+    "reason": "Consultanță în management SCIM pentru instituții publice, cu servicii de achiziții publice, potrivit parțial profilului."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3459926",
+    "title": "SPECIALIST IN ACHIZITII",
+    "company": "DIVINGARDEN SRL",
+    "location": [
+      "Beiuș",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:31.880Z",
+    "status": "scraped",
+    "tags": [
+      "proceduri de achiziție",
+      "achiziții"
+    ],
+    "matchPercentage": 65,
+    "reason": "Specialist achiziții cu experiență sub 3 ani, potrivire parțială pe procedurile de achiziție."
   }
 ]
