@@ -11,10 +11,10 @@
     "status": "scraped",
     "tags": [
       "fonduri europene",
-      "elaborare proiecte"
+      "implementare proiecte"
     ],
-    "matchPercentage": 90,
-    "reason": "Rol junior direct pe accesarea și elaborarea proiectelor cu fonduri europene, potrivit competențelor tale."
+    "matchPercentage": 85,
+    "reason": "Post junior de consultant fonduri europene, direct relevant pentru implementarea proiectelor finanțate extern."
   },
   {
     "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-2",
@@ -28,62 +28,45 @@
     "status": "scraped",
     "tags": [
       "fonduri europene",
-      "implementarea proiectelor"
+      "managementul bugetului"
     ],
     "matchPercentage": 78,
-    "reason": "Consultant fonduri europene fără cerință explicită de vechime, cu sarcini de elaborare și depunere proiecte."
+    "reason": "Consultant fonduri europene fără cerință de senioritate, relevant pentru elaborarea și depunerea proiectelor."
   },
   {
-    "url": "https://scandia.ro/joburi/expert-achizitii-publice",
-    "title": "Expert Achizitii Publice",
-    "company": "SCANDIA FOOD SRL",
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/KHPFmUUU0M",
+    "title": "Specialist Achizitii",
+    "company": "ELECTROGRUP SA",
     "location": [
-      "România"
+      "Cluj-Napoca",
+      "Romania"
     ],
     "salary": null,
-    "date": "2026-12-03T17:59:31.828Z",
+    "date": "2026-12-04T14:30:16Z",
     "status": "scraped",
     "tags": [
-      "achiziții publice",
-      "managementul proiectelor"
+      "proceduri achiziție",
+      "echipamente"
     ],
-    "matchPercentage": 75,
-    "reason": "Expert achiziții publice, domeniu direct relevant pentru competențele de achiziții și management de proiect."
+    "matchPercentage": 63,
+    "reason": "Achiziții de echipamente tehnice în sector privat, parțial relevante pentru competențele de achiziții, cu nivel compatibil."
   },
   {
-    "url": "https://harrison.ro/cariere/job/consultant-in-management-scim",
-    "title": "Consultant in management SCIM",
-    "company": "HARRISON CONSULTING &amp; MANAGEMENT SRL",
+    "url": "https://bearingpoint.ro/en-ro/careers/open-roles/offer?id=T8465541",
+    "title": "Product Owner / Project Management Internship Bucharest",
+    "company": "BEARINGPOINT SRL",
     "location": [
       "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-03T17:59:31.954Z",
+    "date": "2026-12-03T17:59:31.832Z",
     "status": "scraped",
     "tags": [
-      "administrație publică",
-      "achiziții publice"
+      "managementul proiectelor",
+      "planificarea etapelor"
     ],
-    "matchPercentage": 70,
-    "reason": "Consultanță în management SCIM pentru instituții publice, cu servicii de achiziții publice, potrivit parțial profilului."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3459926",
-    "title": "SPECIALIST IN ACHIZITII",
-    "company": "DIVINGARDEN SRL",
-    "location": [
-      "Beiuș",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:31.880Z",
-    "status": "scraped",
-    "tags": [
-      "proceduri de achiziție",
-      "achiziții"
-    ],
-    "matchPercentage": 65,
-    "reason": "Specialist achiziții cu experiență sub 3 ani, potrivire parțială pe procedurile de achiziție."
+    "matchPercentage": 62,
+    "reason": "Internship în managementul proiectelor care acoperă planificare și coordonare, deși în context IT/SAP."
   }
 ]
