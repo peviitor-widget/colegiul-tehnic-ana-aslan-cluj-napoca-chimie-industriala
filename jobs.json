@@ -1,38 +1,38 @@
 [
   {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/KHPFmUUU0M",
-    "title": "Specialist Achizitii",
-    "company": "ELECTROGRUP SA",
+    "url": "https://jobica.ro/job/specialist-achizitii-oradea-anofm-3173115",
+    "title": "Specialist in achizitii",
+    "company": "NETPRO SRL",
     "location": [
-      "Cluj-Napoca",
+      "Municipiul Oradea",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-05T15:21:22Z",
+    "date": "2026-02-12T07:06:59Z",
     "status": "scraped",
     "tags": [
-      "proceduri de achiziție",
-      "achiziția echipamentelor"
+      "proceduri achiziție",
+      "achiziții echipamente"
     ],
-    "matchPercentage": 68,
-    "reason": "Achiziții de echipamente tehnice cu RFI/RFQ/RFP și evaluare de oferte, potrivire parțială cu competențele de achiziții."
+    "matchPercentage": 74,
+    "reason": "Rol de achiziții potrivit ca domeniu, dar anunțul nu precizează nivelul sau experiența cerută."
   },
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158683677-working-student-purchasing",
-    "title": "Working Student - Purchasing",
-    "company": "ROBERT BOSCH SRL",
+    "url": "https://cauta.ro/locuri-de-munca/anunt/specialist-in-achizitii-oradea-bihor-3173115",
+    "title": "Specialist în achiziții",
+    "company": "NETPRO SRL",
     "location": [
-      "Timișoara",
+      "MUNICIPIUL ORADEA",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-05T15:26:02.788Z",
+    "date": "2026-12-06T14:58:26Z",
     "status": "scraped",
     "tags": [
-      "proceduri de achiziție",
-      "achiziția echipamentelor"
+      "proceduri achiziție",
+      "achiziții echipamente"
     ],
-    "matchPercentage": 63,
-    "reason": "Job entry-level de achiziții care folosește parțial competențele de proceduri de achiziție, deși în sector privat și nu public."
+    "matchPercentage": 74,
+    "reason": "Rol de achiziții relevant ca domeniu, dar anunțul nu precizează nivelul sau experiența cerută."
   }
 ]
