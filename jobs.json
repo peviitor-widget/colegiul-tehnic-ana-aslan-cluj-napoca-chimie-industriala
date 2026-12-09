@@ -8,14 +8,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:55:16.753Z",
+    "date": "2026-12-08T17:57:59.115Z",
     "status": "scraped",
     "tags": [
-      "managementul proiectelor",
-      "monitorizarea termenelor"
+      "planificarea etapelor proiectului",
+      "managementul bugetului de proiect"
     ],
-    "matchPercentage": 80,
-    "reason": "Administrare de proiect: planuri, buget, termene, calitate și managementul schimbării, direct relevant și la nivel de working student."
+    "matchPercentage": 75,
+    "reason": "Administrare de proiecte cu planuri, buget, termene și dependențe, potrivit pentru nivel de student."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/KHPFmUUU0M",
@@ -26,31 +26,13 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:47:08Z",
+    "date": "2026-12-08T17:52:24Z",
     "status": "scraped",
     "tags": [
-      "proceduri de achizitie",
-      "achizitii"
+      "achiziții echipamente",
+      "proceduri de achiziție"
     ],
-    "matchPercentage": 63,
-    "reason": "Achiziții de echipamente și servicii tehnice cu evaluare de oferte și proceduri de achiziție, parțial relevant."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165043534-working-student-for-health-safety-and-environment",
-    "title": "Working Student for Health Safety and Environment",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-07T18:55:16.753Z",
-    "status": "scraped",
-    "tags": [
-      "protectia sanatatii",
-      "echipamente de protectie"
-    ],
-    "matchPercentage": 60,
-    "reason": "Rol HSE parțial relevant prin protecția sănătății și echipamentele de protecție, dar orientat pe securitate ocupațională în mediu de inginerie."
+    "matchPercentage": 65,
+    "reason": "Achiziții de echipamente tehnice cu RFQ, evaluare oferte și negociere, parțial potrivit nivelului mid."
   }
 ]
