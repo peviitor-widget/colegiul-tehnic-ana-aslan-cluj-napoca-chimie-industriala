@@ -1,5 +1,23 @@
 [
   {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162666109-working-student-technical-project-administration",
+    "title": "Working Student – Technical Project Administration",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-10T22:15:46.695Z",
+    "status": "scraped",
+    "tags": [
+      "managementul proiectelor",
+      "planificare"
+    ],
+    "matchPercentage": 82,
+    "reason": "Administrare de proiecte cu planuri, buget și termene, folosind direct competențele de management al proiectelor la nivel de student."
+  },
+  {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/KHPFmUUU0M",
     "title": "Specialist Achizitii",
     "company": "ELECTROGRUP SA",
@@ -8,49 +26,31 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-09T20:14:00Z",
+    "date": "2026-12-10T22:09:54Z",
     "status": "scraped",
     "tags": [
       "achiziții",
-      "proceduri"
+      "echipamente"
     ],
-    "matchPercentage": 70,
-    "reason": "Activități de achiziții tehnice cu evaluare oferte și negociere se potrivesc competențelor tale."
+    "matchPercentage": 75,
+    "reason": "Specialist achiziții pentru echipamente tehnice, folosind competențele de proceduri de achiziție și dotare, la nivel potrivit."
   },
   {
-    "url": "https://jobica.ro/job/specialist-achizitii-oradea-anofm-3173115",
-    "title": "Specialist in achizitii",
-    "company": "NETPRO SRL",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165043534-working-student-for-health-safety-and-environment",
+    "title": "Working Student for Health Safety and Environment",
+    "company": "ROBERT BOSCH SRL",
     "location": [
-      "Municipiul Oradea",
+      "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-02-12T07:06:59Z",
+    "date": "2026-12-10T22:15:46.695Z",
     "status": "scraped",
     "tags": [
-      "achiziții",
-      "buget proiect"
+      "protecția sănătății",
+      "risc sanitar"
     ],
-    "matchPercentage": 60,
-    "reason": "Rol de specialist în achiziții care folosește competențe de achiziție și buget, dar în sector privat, fără indicii clare de achiziții publice/POIM."
-  },
-  {
-    "url": "https://cauta.ro/locuri-de-munca/anunt/specialist-in-achizitii-oradea-bihor-3173115",
-    "title": "Specialist în achiziții",
-    "company": "NETPRO SRL",
-    "location": [
-      "MUNICIPIUL ORADEA",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-09T19:48:33Z",
-    "status": "scraped",
-    "tags": [
-      "achiziții",
-      "buget proiect"
-    ],
-    "matchPercentage": 60,
-    "reason": "Specialist în achiziții cu atribuții relevante de achiziție și buget, dar sector privat fără achiziții publice explicite."
+    "matchPercentage": 62,
+    "reason": "HSE acoperă protecția sănătății și gestionarea riscurilor, parțial relevant pentru profilul tău de sănătate/risc, la nivel de student."
   }
 ]
